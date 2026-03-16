@@ -1,0 +1,93 @@
+﻿PVObject_=pvGInverter
+  Comment=Deye	SUN-8K-SG01LP1-US	Datasheet
+  Version=7.4.6
+  ParObj1=2023
+  Flags=$00100470
+
+  PVObject_Commercial=pvCommercial
+    Comment=www.Sunsynk.com   (Hong kong)
+    Flags=$0041
+    Manufacturer=Deye
+    Model=SUN-8K-SG01LP1-US
+    DataSource=Datasheet
+    YearBeg=2023
+    Width=0.420
+    Height=0.670
+    Depth=0.233
+    Weight=32.000
+    NPieces=100
+    PriceDate=09/04/24 17:07
+    Remarks, Count=10
+      Str_1=- Modelo US -
+      Str_2=Exclusivo para locais alimentados com rede bifásica 220V.
+      Str_3=Tensão Fase-Neutro 127V
+      Str_4=Tensão Fase-Fase 220V
+      Str_5
+      Str_6=Tecnologia: Inversor híbrido, montado na parede
+      Str_7=Proteção: IP 65
+      Str_8=Controle: Bateria Lítio ou Chumbo-Ácido de 48V (40-60VDC), máx
+      Str_9=carga/descarga 190 A
+      Str_10=Permite até 16 inversores em paralelo
+    End of Remarks=Permite até 16 inversores em paralelo
+  End of PVObject pvCommercial
+
+  Converter=TConverter
+    PNomConv=8.800
+    PMaxOUT=8.800
+    VOutConv=220.0
+    VMppMin=150
+    VMPPMax=425
+    VmppNom=370.0
+    Vmpp_PMax=174.9
+    VAbsMax=500
+    PSeuil=44.00
+    EfficMax=97.50
+    EfficEuro=96.40
+    FResNorm=3.00
+    ModeOper=MPPT
+    CompPMax=Lim
+    CompVMax=Lim
+    MonoTri=Bi
+    ModeAffEnum=Efficf_PIn
+    UnitAffEnum=kW
+    PNomDC=8.000
+    PMaxDC=10.400
+    IDCMax=0.000
+    IMaxDC=28.000
+    INomDC=22.000
+    INomAC=36.400
+    IMaxAC=40.000
+    TPNom=50.0
+    TPMax=25.0
+    TPLim1=60.0
+    PInEffMax =5280.000
+    PThreshEff=77.42
+    HasdefaultPThresh=True
+
+    ProfilPIO=TCubicProfile
+      NPtsMax=11
+      NPtsEff=8
+      LastCompile=$008D
+      Mode=1
+      Point_1=44,0
+      Point_2=264,188
+      Point_3=440,365
+      Point_4=880,807
+      Point_5=1760,1687
+      Point_6=2640,2561
+      Point_7=5280,5148
+      Point_8=8800,8516
+      Point_9=0,0
+      Point_10=0,0
+      Point_11=0,0
+    End of TCubicProfile
+  End of TConverter
+  NbInputs=1
+  NbMPPT=2
+  TanPhiMin=-0.329
+  TanPhiMax=0.329
+  NbMSInterne=2
+  MasterSlave=No_M_S
+  DC_Switch=Yes
+  MS_Thresh=0.8
+End of PVObject pvGInverter

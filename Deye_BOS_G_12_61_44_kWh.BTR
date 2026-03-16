@@ -1,0 +1,91 @@
+﻿PVObject_=pvBattery
+  Comment=Deye	BOS-G 12 - 61.44 kWh	Datasheet 2023
+  Version=7.4.6
+  ParObj1=2023
+  Flags=$80000000
+
+  PVObject_Commercial=pvCommercial
+    Comment=www.deyeess.com  (China)
+    Flags=$0041
+    Manufacturer=Deye
+    Model=BOS-G 12 - 61.44 kWh
+    DataSource=Datasheet 2023
+    YearBeg=2023
+    Width=0.600
+    Height=2.240
+    Depth=0.550
+    Weight=628.000
+    NPieces=100
+    PriceDate=05/04/24 08:28
+    Remarks, Count=3
+      Str_1=Rack, IP20
+      Str_2=Communication  RS485 / CAN 2.0 / LED
+      Str_3
+    End of Remarks
+  End of PVObject pvCommercial
+  BattModeAff=WholeBatt
+  BattTechnol=Li_LFP
+  Category=Rack
+  NCellSerie=16
+  NCellParall=1
+  NBlockSerie=12
+  NBlockParall=1
+  CapNomC10=100.00
+  DataShDishHours=1.00
+  PeukertCoeff=1.020
+  VNomCell=3.2
+  VHalfSOC_TRef=3.270
+  AlphaSOC=0.1200
+  BattTempRef=20.0
+  ResInterne=0.0016
+  EfficI=0.960
+  SOCLD=0.150
+  DVDech=1.200
+  SOCLG=0.900
+  ResCorrAmpl=15.000
+  VMax_Charge=3.7
+  VMinDischarge=2.6
+  IMaxCharge=100.000
+  IMaxDischarge=100.000
+  TempMinCharge=0.0
+  TempMinDisch=-20.0
+  ActivE_ResInt=35.0
+  IAutoDech=0.00480
+  DureeVie20=10.00
+
+  CapaTemper=TCubicProfile
+    NPtsMax=5
+    NPtsEff=5
+    LastCompile=$0081
+    Mode=3
+    Point_1=-10.00,0.60
+    Point_2=0.00,0.79
+    Point_3=10.00,0.91
+    Point_4=20.00,1.00
+    Point_5=40.00,1.12
+  End of TCubicProfile
+
+  IAutoShape=TCubicProfile
+    NPtsMax=5
+    NPtsEff=5
+    LastCompile=$0085
+    Mode=3
+    Point_1=-5.00,0.80
+    Point_2=15.00,0.84
+    Point_3=25.00,1.00
+    Point_4=35.00,2.00
+    Point_5=45.00,10.00
+  End of TCubicProfile
+
+  NbCycleMax=TCubicProfile
+    NPtsMax=5
+    NPtsEff=5
+    LastCompile=$0085
+    Mode=3
+    Point_1=0.20,24000.00
+    Point_2=0.40,12000.00
+    Point_3=0.60,8000.00
+    Point_4=0.80,6000.00
+    Point_5=1.00,3500.00
+  End of TCubicProfile
+End of PVObject pvBattery

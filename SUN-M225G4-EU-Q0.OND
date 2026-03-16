@@ -1,0 +1,82 @@
+PVObject_=pvGInverter
+  Comment=Ningbo Deye Inverter Technology Co.,Ltd	SUN-M225G4-EU-Q0	2024
+  Version=7.2
+  Flags=$04F1
+
+  PVObject_Commercial=pvCommercial
+    Comment=Ningbo Deye Inverter Technology Co.,Ltd
+    Flags=$0041
+    Manufacturer=Ningbo Deye Inverter Technology Co.,Ltd
+    Model=SUN-M225G4-EU-Q0
+    DataSource=2024
+    Width=0.311
+    Height=0.250
+    Depth=0.0365
+    Weight=5.100
+    NPieces=100
+    PriceDate=06/03/24 08:59
+  End of PVObject pvCommercial
+  Transfo=Transfo
+
+  Converter=TConverter
+    PNomConv=2.250
+    PMaxOUT=2.250
+    VOutConv=220.0
+    VMppMin=25
+    VMPPMax=55
+    Vmpp_PMax=39.9
+    VAbsMax=60
+    PSeuil=9.9
+    EfficMax=96.50
+    EfficEuro=96.00
+    FResNorm=3.00
+    ModeOper=MPPT
+    CompPMax=Lim
+    CompVMax=Lim
+    MonoTri=Mono
+    ModeAffEnum=Efficf_PIn
+    UnitAffEnum=kW
+    PNomDC=2.250
+    PMaxDC=3.4160
+    IDCMax=0.0
+    IMaxDC=52.0
+    INomAC=10.3
+    IMaxAC=10.3
+    TPNom=45.0
+    TPMax=25.0
+    TPLim1=60.0
+    TPLimAbs=62.0
+    PLim1=1.000
+    PInEffMax =1350.000
+    PThreshEff=57.3
+    HasdefaultPThresh=True
+
+    ProfilPIO=TCubicProfile
+      NPtsMax=11
+      NPtsEff=7
+      LastCompile=$008D
+      Mode=1
+      Point_1=65,34,0.0
+      Point_2=112.0,49.3
+      Point_3=225.0,165.8
+      Point_4=450.0,397.1
+      Point_5=675.0,626.3
+      Point_6=1350.0,1302.0
+      Point_7=2250.0,2171.0
+      Point_8=0.0,0.0
+      Point_9=0.0,0.0
+      Point_10=0.0,0.0
+      Point_11=0.0,0.0
+    End of TCubicProfile
+  End of TConverter
+  NbInputs=4
+  NbMPPT=4
+  NbMSInterne=2
+  MasterSlave=No_M_S
+  IsolSurvey =Yes
+  DC_Switch=No
+  AC_Switch=No
+  DiscAdjust=Yes
+  MS_Thresh=0.8
+  Night_Loss=0.05
+End of PVObject pvGInverter
